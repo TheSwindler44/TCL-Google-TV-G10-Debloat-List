@@ -1,0 +1,256 @@
+
+# ============================================================
+# TCL G10 - ANDROID 14 - US MODEL - AU12
+# AGGRESSIVE DEBLOAT PROFILE
+#
+# Primary usage:
+#   - Streaming applications
+#   - Web browsing / occasional video playback
+#   - Chromecast phone casting
+#   - Occasional AirPlay
+#   - Google Play Store app installation
+#
+# Goal:
+#   Reduce unnecessary background processes, TCL services,
+#   advertising, analytics, unused system apps and features.
+#
+# IMPORTANT:
+#   This list disables packages for Android user 0.
+#   It does not uninstall APKs.
+#   Restore with tools/restore.sh using this same file.
+#
+# Streaming apps and browsers are intentionally preserved.
+# ============================================================
+
+
+# ============================================================
+# 1. TCL CONTENT, PROMOTIONS AND HOME-SCREEN SERVICES
+# ============================================================
+
+com.tcl.tv.tclhome_passive             # TCL home-screen content
+com.tcl.partnercustomizer              # TCL home-screen customization
+com.tcl.interactive                    # TCL TIAS background service
+com.tcl.smartlink.core                 # Silent app installation service
+
+com.tcl.channelplus                    # TCL Live FAST channels
+
+
+# ============================================================
+# 2. RETAIL DEMO / STORE MODE
+# ============================================================
+
+com.tcl.exhibit                        # Retail demonstration
+com.tcl.esticker                       # Retail/demo functionality
+
+
+# ============================================================
+# 3. UNUSED TCL PREINSTALLED APPLICATIONS
+# ============================================================
+
+com.tcl.ocean.instructions             # Electronic manual
+com.tcl.repairguide                    # Repair guide
+com.tcl.hotelmenu                      # Hotel-mode portal
+
+com.tcl.messagebox                     # TCL push messages
+com.tcl.usercenter                     # TCL account prompts
+com.tcl.useragreement                  # TCL agreement interface
+com.tcl.smartalexa                     # Alexa integration
+
+#com.tcl.gamebar                        # Console game-mode overlay
+#com.tcl.ui_mediaCenter                 # USB media playback
+#com.tcl.UpdatePeripheral               # TCL peripheral updater
+
+
+# ============================================================
+# 4. TCL TELEMETRY / ANALYTICS / DIAGNOSTICS
+# ============================================================
+
+tv.samba.ssm.ui                        # Samba TV ACR viewing analytics
+com.tcl.logkit                         # TCL diagnostic logging
+com.tcl.guard                          # TGuard memory cleaner
+
+
+# ============================================================
+# 5. GOOGLE TV EXTRAS AND UNUSED GOOGLE SERVICES
+# ============================================================
+
+android.autoinstalls.config.google.gtvpai  # Google TV preinstall config
+
+com.google.android.feedback             # Google feedback
+com.google.android.marvin.talkback      # TalkBack screen reader
+#com.google.android.apps.tv.dreamx       # Ambient Mode screensaver
+
+com.google.android.play.games           # Google Play Games
+com.google.android.videos               # Google TV / Play Movies storefront
+com.google.android.katniss              # Google Assistant
+
+com.google.android.syncadapters.calendar # Calendar synchronization
+
+com.android.printspooler                # Printing service
+com.android.adservices.api              # Advertising services
+com.android.ondevicepersonalization.services # On-device personalization
+com.android.federatedcompute.services   # Federated computing
+
+com.android.tv.feedbackconsent          # TV feedback consent
+
+
+# ============================================================
+# 6. GOOGLE TV PHONE REMOTE
+# ============================================================
+
+# Not required for Chromecast screen casting.
+# Disable if you do not use the Google TV phone remote app.
+
+com.google.android.tv.remote.service
+
+
+# ============================================================
+# 7. OPTIONAL TCL / THIRD-PARTY COMPONENTS
+# ============================================================
+
+# These are not enabled in this profile because they were not
+# confirmed as installed on your particular G10 inventory.
+#
+# com.tcl.waterfall.overseas
+# com.tcl.magiconnectfree
+# com.roku.web.trc
+# com.tcl.t_solo
+# com.tcl.hearaid
+
+
+# ============================================================
+# 8. STREAMING APPLICATIONS - DO NOT DISABLE
+# ============================================================
+
+# com.hulu.livingroomplus
+# com.wbd.stream
+# com.cbs.ott
+# tv.twitch.android.app
+# com.peacocktv.peacockandroid
+# com.google.android.youtube.tv
+# tv.pluto.android
+# com.disney.disneyplus
+# com.netflix.ninja
+# com.google.android.youtube.tvunplugged
+# com.google.android.youtube.tvmusic
+# com.crunchyroll.crunchyroid
+# com.apple.atve.androidtv.appletv
+# com.tubitv
+# com.amazon.amazonvideo.livingroom
+# com.tcl.tv.plus
+
+
+# ============================================================
+# 9. BROWSERS AND WEBVIEW - DO NOT DISABLE
+# ============================================================
+
+# com.tcl.browser
+# com.tcl.android.webview
+# com.google.android.webview
+# com.android.chrome
+
+
+# ============================================================
+# 10. CHROMECAST / SCREEN CASTING - DO NOT DISABLE
+# ============================================================
+
+# Chromecast receiver
+# com.google.android.apps.mediashell
+
+# Google infrastructure required by casting and Play Store
+# com.google.android.gms
+# com.google.android.gsf
+
+# AirPlay
+# com.tcl.airplay2
+# com.realtek.airplay2
+
+# Miracast, if installed
+# com.tcl.miracast
+
+
+# ============================================================
+# 11. GOOGLE PLAY STORE - DO NOT DISABLE
+# ============================================================
+
+# com.android.vending
+# com.google.android.gms
+# com.google.android.gsf
+
+
+# ============================================================
+# 12. ESSENTIAL TCL / ANDROID SYSTEM SERVICES - DO NOT DISABLE
+# ============================================================
+
+# Stock Google TV launcher
+# com.google.android.apps.tv.launcherx
+
+# Google TV setup
+# com.google.android.tungsten.setupwraith
+
+# TCL system services
+# com.tcl.systemserver
+# com.tcl.systemui.plugin
+# com.tcl.suspension
+# com.tcl.dashboard
+# com.tcl.tv
+# com.tcl.tvinput
+# com.tcl.autopair
+# com.tcl.initsetup
+# com.tcl.ttvs
+
+# Android system infrastructure
+# com.android.systemui
+# com.android.settings
+# com.android.providers.settings
+# com.android.providers.media
+# com.android.permissioncontroller
+
+
+# ============================================================
+# 13. FEATURES INTENTIONALLY REMOVED FROM DAILY USE
+# ============================================================
+
+# Live FAST channels
+# Game mode overlay
+# USB media center
+# TCL hotel mode
+# TCL retail demonstration
+# TCL promotional home-screen content
+# TCL analytics and diagnostic logging
+# Google Assistant
+# Google Play Games
+# Google TV Movies storefront
+# Ambient Mode
+# TalkBack
+# Google TV phone remote
+# Calendar synchronization
+# Printing
+# Android advertising services
+
+
+# ============================================================
+# 14. CRITICAL FIRMWARE WARNING
+# ============================================================
+
+# NEVER DISABLE:
+#
+# com.google.android.apps.tv.launcherx
+#
+# Disabling this package has caused a boot loop on the
+# exact G10_4K_US_NF / AU12 firmware.
+#
+# Also retain:
+#
+# com.tcl.ttvs
+# com.tcl.systemserver
+# com.tcl.tv
+# com.tcl.tvinput
+# com.tcl.suspension
+# com.google.android.gms
+# com.google.android.gsf
+# com.google.android.apps.mediashell
+# com.google.android.tungsten.setupwraith
+#
+# Keep firmware updating, casting, system UI and Play Store.
+# ============================================================
