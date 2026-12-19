@@ -101,7 +101,7 @@ com.android.tv.feedbackconsent          # TV feedback consent
 # Not required for Chromecast screen casting.
 # Disable if you do not use the Google TV phone remote app.
 
-com.google.android.tv.remote.service
+#com.google.android.tv.remote.service
 
 
 # ============================================================
